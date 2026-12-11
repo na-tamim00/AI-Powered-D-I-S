@@ -1,0 +1,299 @@
+{
+  "DEV-001": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": null,
+      "invoice_date": "2026-01-16",
+      "invoice_number": "INV-DEV-001",
+      "subtotal": "214.00",
+      "supplier_name": "North Supply DEV-001",
+      "tax": "7.00",
+      "total": "221.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "214.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "107.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.09447930000169436,
+    "status": "extracted"
+  },
+  "DEV-002": {
+    "error_code": null,
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer DEV-002",
+      "invoice_date": "2026-01-17",
+      "invoice_number": "INV-DEV-002",
+      "subtotal": "260",
+      "supplier_name": "North Supply DEV-002",
+      "tax": "7",
+      "total": "267"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "260",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "130"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.05647230000249692,
+    "status": "extracted"
+  },
+  "DEV-003": {
+    "error_code": "OCR_UNAVAILABLE",
+    "fields": {},
+    "issues": [],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.08957589999772608,
+    "status": "failed"
+  },
+  "DEV-004": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer DEV-004",
+      "invoice_date": null,
+      "invoice_number": "INV-DEV-004",
+      "subtotal": "212.00",
+      "supplier_name": "North Supply DEV-004",
+      "tax": "7.00",
+      "total": "219.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "212.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "106.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.043094600001495564,
+    "status": "extracted"
+  },
+  "DEV-005": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer DEV-005",
+      "invoice_date": "2026-01-20",
+      "invoice_number": "INV-DEV-005",
+      "subtotal": "144.00",
+      "supplier_name": "North Supply DEV-005",
+      "tax": "7.00",
+      "total": "151.00"
+    },
+    "issues": [],
+    "line_items": [
+      {
+        "amount": "144.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "72.00"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.050084200000128476,
+    "status": "extracted"
+  },
+  "DEV-006": {
+    "error_code": "OCR_UNAVAILABLE",
+    "fields": {},
+    "issues": [],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.05608510000092792,
+    "status": "failed"
+  },
+  "DEV-007": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.05420410000078846,
+    "status": "extracted"
+  },
+  "DEV-008": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer DEV-008",
+      "invoice_date": "2026-01-23",
+      "invoice_number": "INV-DEV-008",
+      "subtotal": "138.00",
+      "supplier_name": "North Supply DEV-008",
+      "tax": null,
+      "total": "145.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "138.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "69.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.0462599999991653,
+    "status": "extracted"
+  },
+  "DEV-009": {
+    "error_code": "OCR_UNAVAILABLE",
+    "fields": {},
+    "issues": [],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.060021299999789335,
+    "status": "failed"
+  },
+  "DEV-010": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer DEV-010",
+      "invoice_date": null,
+      "invoice_number": "INV-DEV-010",
+      "subtotal": "212",
+      "supplier_name": "North Supply DEV-010",
+      "tax": "7",
+      "total": "219"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "212",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "106"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.047103999997489154,
+    "status": "extracted"
+  },
+  "DEV-011": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.0464231000005384,
+    "status": "extracted"
+  },
+  "DEV-012": {
+    "error_code": "OCR_UNAVAILABLE",
+    "fields": {},
+    "issues": [],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.06045100000119419,
+    "status": "failed"
+  }
+}

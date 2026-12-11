@@ -1,0 +1,396 @@
+[
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": null,
+      "invoice_date": "2026-01-16",
+      "invoice_number": "INV-DEV-001",
+      "subtotal": "214.00",
+      "supplier_name": "North Supply DEV-001",
+      "tax": "7.00",
+      "total": "221.00"
+    },
+    "id": "DEV-001",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "214.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "107.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_customer",
+    "split": "dev"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer DEV-002",
+      "invoice_date": "2026-01-17",
+      "invoice_number": "INV-DEV-002",
+      "subtotal": "260",
+      "supplier_name": "North Supply DEV-002",
+      "tax": "7",
+      "total": "267"
+    },
+    "id": "DEV-002",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "260",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "130"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_currency",
+    "split": "dev"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": "2026-01-18",
+      "invoice_number": "INV-DEV-003",
+      "subtotal": "236.00",
+      "supplier_name": "North Supply DEV-003",
+      "tax": "7.00",
+      "total": "243.00"
+    },
+    "id": "DEV-003",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "236.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "118.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_customer",
+    "split": "dev"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer DEV-004",
+      "invoice_date": null,
+      "invoice_number": "INV-DEV-004",
+      "subtotal": "212.00",
+      "supplier_name": "North Supply DEV-004",
+      "tax": "7.00",
+      "total": "219.00"
+    },
+    "id": "DEV-004",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "212.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "106.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_date",
+    "split": "dev"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer DEV-005",
+      "invoice_date": "2026-01-20",
+      "invoice_number": "INV-DEV-005",
+      "subtotal": "144.00",
+      "supplier_name": "North Supply DEV-005",
+      "tax": "7.00",
+      "total": "151.00"
+    },
+    "id": "DEV-005",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "144.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "72.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "clean",
+    "split": "dev"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer DEV-006",
+      "invoice_date": "2026-01-21",
+      "invoice_number": "INV-DEV-006",
+      "subtotal": "128.00",
+      "supplier_name": "North Supply DEV-006",
+      "tax": "7.00",
+      "total": "148.00"
+    },
+    "id": "DEV-006",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "128.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "64.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "total_error",
+    "split": "dev"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer DEV-007",
+      "invoice_date": null,
+      "invoice_number": "INV-DEV-007",
+      "subtotal": "142.00",
+      "supplier_name": "North Supply DEV-007",
+      "tax": "7.00",
+      "total": "149.00"
+    },
+    "id": "DEV-007",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "142.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "71.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "ambiguous_date",
+    "split": "dev"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer DEV-008",
+      "invoice_date": "2026-01-23",
+      "invoice_number": "INV-DEV-008",
+      "subtotal": "138.00",
+      "supplier_name": "North Supply DEV-008",
+      "tax": null,
+      "total": "145.00"
+    },
+    "id": "DEV-008",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "138.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "69.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_tax",
+    "split": "dev"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer DEV-009",
+      "invoice_date": "2026-01-24",
+      "invoice_number": "INV-DEV-009",
+      "subtotal": "200",
+      "supplier_name": "North Supply DEV-009",
+      "tax": "7",
+      "total": "207"
+    },
+    "id": "DEV-009",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "200",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "100"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "clean",
+    "split": "dev"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer DEV-010",
+      "invoice_date": null,
+      "invoice_number": "INV-DEV-010",
+      "subtotal": "212",
+      "supplier_name": "North Supply DEV-010",
+      "tax": "7",
+      "total": "219"
+    },
+    "id": "DEV-010",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "212",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "106"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "missing_date",
+    "split": "dev"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer DEV-011",
+      "invoice_date": "2026-01-26",
+      "invoice_number": "INV-DEV-011",
+      "subtotal": "131.00",
+      "supplier_name": "North Supply DEV-011",
+      "tax": "7.00",
+      "total": "138.00"
+    },
+    "id": "DEV-011",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "122.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "61.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "subtotal_error",
+    "split": "dev"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer DEV-012",
+      "invoice_date": "2026-01-27",
+      "invoice_number": "INV-DEV-012",
+      "subtotal": "138.00",
+      "supplier_name": "North Supply DEV-012",
+      "tax": "7.00",
+      "total": "145.00"
+    },
+    "id": "DEV-012",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "147.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "69.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "line_error",
+    "split": "dev"
+  }
+]

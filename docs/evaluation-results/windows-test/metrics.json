@@ -1,0 +1,762 @@
+{
+  "dataset": {
+    "currencies": {
+      "BDT": 9,
+      "EUR": 9,
+      "JPY": 9,
+      "USD": 9
+    },
+    "documents": 36,
+    "layouts": {
+      "receipt": 9,
+      "reordered": 9,
+      "standard": 9,
+      "statement": 9
+    },
+    "pages": 43,
+    "scenarios": {
+      "ambiguous_date": 4,
+      "clean": 4,
+      "line_error": 4,
+      "missing_currency": 4,
+      "missing_customer": 4,
+      "missing_date": 4,
+      "missing_tax": 4,
+      "subtotal_error": 4,
+      "total_error": 4
+    },
+    "types": {
+      "digital": 24,
+      "scanned": 12
+    }
+  },
+  "fixture_version": 1,
+  "labels_sha256": "88e411eba1247beed8d445ecc8754f29351016d38fe6a465f2484c69486e6f26",
+  "performance": {
+    "median_document_seconds": 0.052289,
+    "pages_attempted": 43,
+    "pages_per_second": 19.829783,
+    "peak_python_process_rss_mib": null,
+    "pipeline_seconds": 2.168455
+  },
+  "predictions_sha256": "251ba3a5d89aa3df8d35b0840d29f878d5301484bbb753981eaa218b64cd0475",
+  "quality": {
+    "aggregate_field_counts": {
+      "amount_correct": 58,
+      "correct_null": 20,
+      "exact_correct": 144,
+      "expected_null": 20,
+      "expected_value": 268,
+      "normalized_correct": 144,
+      "predicted_value": 144
+    },
+    "amount_tolerance_accuracy": 0.557692,
+    "correct_null_rate": 1.0,
+    "document_counts": {
+      "extracted": 24,
+      "failed": 12
+    },
+    "document_failure_rate": 0.333333,
+    "document_partial_rate": 0.0,
+    "document_success_rate": 0.666667,
+    "failure_cases": [
+      {
+        "id": "TEST-003",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "statement",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "SUBTOTAL_MISMATCH",
+            "subtotal"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-006",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total",
+          "currency"
+        ],
+        "layout": "reordered",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_OPTIONAL",
+            "tax"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-007",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": false,
+        "status": "extracted",
+        "validation_fn": [
+          [
+            "TOTAL_MISMATCH",
+            "total"
+          ]
+        ],
+        "validation_fp": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ],
+          [
+            "MISSING_OPTIONAL",
+            "line_items"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_number"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "supplier_name"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "total"
+          ]
+        ]
+      },
+      {
+        "id": "TEST-009",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "standard",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-011",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": false,
+        "status": "extracted",
+        "validation_fn": [],
+        "validation_fp": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ],
+          [
+            "MISSING_OPTIONAL",
+            "line_items"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_number"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "supplier_name"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "total"
+          ]
+        ]
+      },
+      {
+        "id": "TEST-012",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "receipt",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "TOTAL_MISMATCH",
+            "total"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-015",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total",
+          "currency"
+        ],
+        "layout": "statement",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_OPTIONAL",
+            "tax"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-018",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total"
+        ],
+        "layout": "reordered",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_REQUIRED",
+            "currency"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-019",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": false,
+        "status": "extracted",
+        "validation_fn": [
+          [
+            "SUBTOTAL_MISMATCH",
+            "subtotal"
+          ]
+        ],
+        "validation_fp": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ],
+          [
+            "MISSING_OPTIONAL",
+            "line_items"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_number"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "supplier_name"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "total"
+          ]
+        ]
+      },
+      {
+        "id": "TEST-021",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "standard",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-023",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": false,
+        "status": "extracted",
+        "validation_fn": [],
+        "validation_fp": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ],
+          [
+            "MISSING_OPTIONAL",
+            "line_items"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_number"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "supplier_name"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "total"
+          ]
+        ]
+      },
+      {
+        "id": "TEST-024",
+        "incorrect_fields": [
+          "invoice_number",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "receipt",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-027",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_REQUIRED",
+            "currency"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-030",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "reordered",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-031",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": false,
+        "status": "extracted",
+        "validation_fn": [
+          [
+            "LINE_MATH",
+            "line_items.1.amount"
+          ],
+          [
+            "SUBTOTAL_MISMATCH",
+            "subtotal"
+          ]
+        ],
+        "validation_fp": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ],
+          [
+            "MISSING_OPTIONAL",
+            "line_items"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_number"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "supplier_name"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "total"
+          ]
+        ]
+      },
+      {
+        "id": "TEST-033",
+        "incorrect_fields": [
+          "invoice_number",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "standard",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ]
+        ],
+        "validation_fp": []
+      },
+      {
+        "id": "TEST-035",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "total"
+        ],
+        "layout": "statement",
+        "scanned": false,
+        "status": "extracted",
+        "validation_fn": [
+          [
+            "SUBTOTAL_MISMATCH",
+            "subtotal"
+          ]
+        ],
+        "validation_fp": [
+          [
+            "MISSING_OPTIONAL",
+            "customer_name"
+          ],
+          [
+            "MISSING_OPTIONAL",
+            "line_items"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_date"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "invoice_number"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "supplier_name"
+          ],
+          [
+            "MISSING_REQUIRED",
+            "total"
+          ]
+        ]
+      },
+      {
+        "id": "TEST-036",
+        "incorrect_fields": [
+          "invoice_number",
+          "invoice_date",
+          "supplier_name",
+          "customer_name",
+          "subtotal",
+          "tax",
+          "total",
+          "currency"
+        ],
+        "layout": "receipt",
+        "scanned": true,
+        "status": "failed",
+        "validation_fn": [
+          [
+            "LINE_MATH",
+            "line_items.1.amount"
+          ],
+          [
+            "SUBTOTAL_MISMATCH",
+            "subtotal"
+          ]
+        ],
+        "validation_fp": []
+      }
+    ],
+    "field_counts": {
+      "currency": {
+        "correct_null": 4,
+        "exact_correct": 22,
+        "expected_null": 4,
+        "expected_value": 32,
+        "normalized_correct": 22,
+        "predicted_value": 22,
+        "unsupported_value": 0
+      },
+      "customer_name": {
+        "correct_null": 4,
+        "exact_correct": 16,
+        "expected_null": 4,
+        "expected_value": 32,
+        "normalized_correct": 16,
+        "predicted_value": 16,
+        "unsupported_value": 0
+      },
+      "invoice_date": {
+        "correct_null": 8,
+        "exact_correct": 12,
+        "expected_null": 8,
+        "expected_value": 28,
+        "normalized_correct": 12,
+        "predicted_value": 12,
+        "unsupported_value": 0
+      },
+      "invoice_number": {
+        "exact_correct": 18,
+        "expected_value": 36,
+        "normalized_correct": 18,
+        "predicted_value": 18,
+        "unsupported_value": 0
+      },
+      "subtotal": {
+        "amount_correct": 18,
+        "exact_correct": 18,
+        "expected_value": 36,
+        "normalized_correct": 18,
+        "predicted_value": 18,
+        "unsupported_value": 0
+      },
+      "supplier_name": {
+        "exact_correct": 18,
+        "expected_value": 36,
+        "normalized_correct": 18,
+        "predicted_value": 18,
+        "unsupported_value": 0
+      },
+      "tax": {
+        "amount_correct": 22,
+        "correct_null": 4,
+        "exact_correct": 22,
+        "expected_null": 4,
+        "expected_value": 32,
+        "normalized_correct": 22,
+        "predicted_value": 22,
+        "unsupported_value": 0
+      },
+      "total": {
+        "amount_correct": 18,
+        "exact_correct": 18,
+        "expected_value": 36,
+        "normalized_correct": 18,
+        "predicted_value": 18,
+        "unsupported_value": 0
+      }
+    },
+    "field_exact_accuracy": 0.537313,
+    "field_normalized_accuracy": 0.537313,
+    "line_items": {
+      "fn": 18,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.5,
+      "tp": 18
+    },
+    "unsupported_prediction_rate": 0.0,
+    "validation": {
+      "by_rule": {
+        "BAD_DATE": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 4
+        },
+        "LINE_MATH": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "tp": 2
+        },
+        "MISSING_OPTIONAL": {
+          "fn": 4,
+          "fp": 12,
+          "precision": 0.25,
+          "recall": 0.5,
+          "tp": 4
+        },
+        "MISSING_REQUIRED": {
+          "fn": 4,
+          "fp": 24,
+          "precision": 0.25,
+          "recall": 0.666667,
+          "tp": 8
+        },
+        "SUBTOTAL_MISMATCH": {
+          "fn": 5,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.375,
+          "tp": 3
+        },
+        "TOTAL_MISMATCH": {
+          "fn": 2,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "tp": 2
+        }
+      },
+      "fn": 17,
+      "fp": 36,
+      "precision": 0.389831,
+      "recall": 0.575,
+      "tp": 23
+    }
+  },
+  "runtime": {
+    "cpu_model": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "dependencies": {
+      "Pillow": "13.0.0",
+      "PyMuPDF": "1.27.2.3",
+      "SQLAlchemy": "2.0.48",
+      "alembic": "1.18.4",
+      "fastapi": "0.135.1",
+      "google-genai": "3.8.0",
+      "iso4217": "1.16.20260101",
+      "openpyxl": "3.1.5",
+      "pydantic": "2.12.5",
+      "pydantic-settings": "2.14.2",
+      "pytesseract": "0.3.13",
+      "pytest": "9.0.3",
+      "python-multipart": "0.0.31"
+    },
+    "font": "consola.ttf",
+    "font_sha256": "cf00b507b3286870cc5064ebd0633c303f70b491a4af25eec2d32df413db0179",
+    "gemini_model": null,
+    "logical_cpus_reported_by_os": 4,
+    "machine": "AMD64",
+    "os": "Windows-11-10.0.26300-SP0",
+    "provider": "rules",
+    "python": "3.12.10",
+    "tesseract": null,
+    "tesseract_languages": "eng",
+    "tesseract_psm": 3
+  },
+  "split": "test"
+}

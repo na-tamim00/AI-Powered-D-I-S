@@ -1,0 +1,14 @@
+{
+  "fixture": "1000 digitally generated pages, single invoice, simple appendix",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "pymupdf": "1.27.2.3",
+  "provider": "rules",
+  "page_count": 1000,
+  "pages_processed": 1000,
+  "elapsed_seconds": 1.187,
+  "pages_per_second": 842.3,
+  "status": "extracted",
+  "peak_python_rss_mib": 133.13,
+  "extraction_segment_max_pages": 6
+}

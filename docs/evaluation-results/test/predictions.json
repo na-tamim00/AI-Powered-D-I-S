@@ -1,0 +1,1239 @@
+{
+  "TEST-001": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-001",
+      "invoice_date": "2026-01-16",
+      "invoice_number": "INV-TEST-001",
+      "subtotal": "70",
+      "supplier_name": "North Supply TEST-001",
+      "tax": null,
+      "total": "77"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "70",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "35"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.04572020699993118,
+    "status": "extracted"
+  },
+  "TEST-002": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": "2026-01-17",
+      "invoice_number": "INV-TEST-002",
+      "subtotal": "240.00",
+      "supplier_name": "North Supply TEST-002",
+      "tax": "7.00",
+      "total": "247.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "240.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "120.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.0212011009998605,
+    "status": "extracted"
+  },
+  "TEST-003": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.28234179100013534,
+    "status": "extracted"
+  },
+  "TEST-004": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-004",
+      "invoice_date": "2026-01-19",
+      "invoice_number": "INV-TEST-004",
+      "subtotal": "230",
+      "supplier_name": "North Supply TEST-004",
+      "tax": "7",
+      "total": "237"
+    },
+    "issues": [],
+    "line_items": [
+      {
+        "amount": "230",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "115"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.01988152499984608,
+    "status": "extracted"
+  },
+  "TEST-005": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-005",
+      "invoice_date": "2026-01-20",
+      "invoice_number": "INV-TEST-005",
+      "subtotal": "110.00",
+      "supplier_name": "North Supply TEST-005",
+      "tax": "7.00",
+      "total": "117.00"
+    },
+    "issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "119.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "55.00"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.02144193499998437,
+    "status": "extracted"
+  },
+  "TEST-006": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-006",
+      "invoice_date": "2026-01-21",
+      "invoice_number": "INV-TEST-006",
+      "subtotal": "232.00",
+      "supplier_name": "North Supply TEST-006",
+      "tax": null,
+      "total": "239.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "232.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "116.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.23211797700014358,
+    "status": "extracted"
+  },
+  "TEST-007": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.01964396499988652,
+    "status": "extracted"
+  },
+  "TEST-008": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-008",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-008",
+      "subtotal": "86.00",
+      "supplier_name": "North Supply TEST-008",
+      "tax": "7.00",
+      "total": "93.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "86.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "43.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.01986185500004467,
+    "status": "extracted"
+  },
+  "TEST-009": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-009",
+      "invoice_date": "2026-01-24",
+      "invoice_number": "INV-TEST-009",
+      "subtotal": "224",
+      "supplier_name": "North Supply TEST-009",
+      "tax": "7",
+      "total": "231"
+    },
+    "issues": [],
+    "line_items": [
+      {
+        "amount": "224",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "112"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.2500444040001639,
+    "status": "extracted"
+  },
+  "TEST-010": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-010",
+      "invoice_date": "2026-01-25",
+      "invoice_number": "INV-TEST-010",
+      "subtotal": "270.00",
+      "supplier_name": "North Supply TEST-010",
+      "tax": "7.00",
+      "total": "277.00"
+    },
+    "issues": [],
+    "line_items": [
+      {
+        "amount": "270.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "135.00"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.023959683999919434,
+    "status": "extracted"
+  },
+  "TEST-011": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": null,
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.018335507000074358,
+    "status": "extracted"
+  },
+  "TEST-012": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-012",
+      "invoice_date": "2026-01-27",
+      "invoice_number": "INV-TEST-012",
+      "subtotal": "114",
+      "supplier_name": "North Supply TEST-012",
+      "tax": "7",
+      "total": "134"
+    },
+    "issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "114",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "57"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.2967989149999539,
+    "status": "extracted"
+  },
+  "TEST-013": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-013",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-013",
+      "subtotal": "160.00",
+      "supplier_name": "North Supply TEST-013",
+      "tax": "7.00",
+      "total": "167.00"
+    },
+    "issues": [
+      [
+        "AMBIGUOUS_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "160.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "80.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.020637325000052442,
+    "status": "extracted"
+  },
+  "TEST-014": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-014",
+      "invoice_date": "2026-01-29",
+      "invoice_number": "INV-TEST-014",
+      "subtotal": "172.00",
+      "supplier_name": "North Supply TEST-014",
+      "tax": "7.00",
+      "total": "192.00"
+    },
+    "issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "172.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "86.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.019910058000050412,
+    "status": "extracted"
+  },
+  "TEST-015": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": null,
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 2,
+    "seconds": 0.38545466000005035,
+    "status": "extracted"
+  },
+  "TEST-016": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-016",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-016",
+      "subtotal": "216",
+      "supplier_name": "North Supply TEST-016",
+      "tax": "7",
+      "total": "223"
+    },
+    "issues": [
+      [
+        "AMBIGUOUS_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "216",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "108"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.020635476000052222,
+    "status": "extracted"
+  },
+  "TEST-017": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-017",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-017",
+      "subtotal": "196.00",
+      "supplier_name": "North Supply TEST-017",
+      "tax": "7.00",
+      "total": "203.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "196.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "98.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.017972811999925398,
+    "status": "extracted"
+  },
+  "TEST-018": {
+    "error_code": null,
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer TEST-018",
+      "invoice_date": "2026-02-02",
+      "invoice_number": "INV-TEST-018",
+      "subtotal": "260.00",
+      "supplier_name": "North Supply TEST-018",
+      "tax": "7.00",
+      "total": "267.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "260.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "130.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.22427879800011397,
+    "status": "extracted"
+  },
+  "TEST-019": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.016400479999902018,
+    "status": "extracted"
+  },
+  "TEST-020": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-020",
+      "invoice_date": "2026-02-04",
+      "invoice_number": "INV-TEST-020",
+      "subtotal": "134.00",
+      "supplier_name": "North Supply TEST-020",
+      "tax": "7.00",
+      "total": "154.00"
+    },
+    "issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "134.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "67.00"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.019068334999928993,
+    "status": "extracted"
+  },
+  "TEST-021": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": "2026-02-05",
+      "invoice_number": "INV-TEST-021",
+      "subtotal": "248.00",
+      "supplier_name": "North Supply TEST-021",
+      "tax": "7.00",
+      "total": "255.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "248.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "124.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.22143417200004478,
+    "status": "extracted"
+  },
+  "TEST-022": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-022",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-022",
+      "subtotal": "234.00",
+      "supplier_name": "North Supply TEST-022",
+      "tax": "7.00",
+      "total": "241.00"
+    },
+    "issues": [
+      [
+        "AMBIGUOUS_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "234.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "117.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.01781503999995948,
+    "status": "extracted"
+  },
+  "TEST-023": {
+    "error_code": null,
+    "fields": {
+      "currency": null,
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.014704964999964432,
+    "status": "extracted"
+  },
+  "TEST-024": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-024",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-024",
+      "subtotal": "130.00",
+      "supplier_name": "North Supply TEST-024",
+      "tax": "7.00",
+      "total": "137.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "130.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "65.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.23362272400004258,
+    "status": "extracted"
+  },
+  "TEST-025": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": null,
+      "invoice_date": "2026-02-09",
+      "invoice_number": "INV-TEST-025",
+      "subtotal": "76.00",
+      "supplier_name": "North Supply TEST-025",
+      "tax": "7.00",
+      "total": "83.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "76.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "38.00"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.02067558699991423,
+    "status": "extracted"
+  },
+  "TEST-026": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-026",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-026",
+      "subtotal": "178",
+      "supplier_name": "North Supply TEST-026",
+      "tax": "7",
+      "total": "185"
+    },
+    "issues": [
+      [
+        "AMBIGUOUS_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "178",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "89"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.019284692999917752,
+    "status": "extracted"
+  },
+  "TEST-027": {
+    "error_code": null,
+    "fields": {
+      "currency": null,
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.2304271800001061,
+    "status": "extracted"
+  },
+  "TEST-028": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-028",
+      "invoice_date": "2026-02-12",
+      "invoice_number": "INV-TEST-028",
+      "subtotal": "229.00",
+      "supplier_name": "North Supply TEST-028",
+      "tax": "7.00",
+      "total": "236.00"
+    },
+    "issues": [
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "220.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "110.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.01943922600003134,
+    "status": "extracted"
+  },
+  "TEST-029": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-029",
+      "invoice_date": "2026-02-13",
+      "invoice_number": "INV-TEST-029",
+      "subtotal": "212.00",
+      "supplier_name": "North Supply TEST-029",
+      "tax": "7.00",
+      "total": "219.00"
+    },
+    "issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "221.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "106.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.016826475000016217,
+    "status": "extracted"
+  },
+  "TEST-030": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": null,
+      "invoice_date": "2026-02-14",
+      "invoice_number": "INV-TEST-030",
+      "subtotal": "224.00",
+      "supplier_name": "North Supply TEST-030",
+      "tax": "7.00",
+      "total": "231.00"
+    },
+    "issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "224.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "112.00"
+      }
+    ],
+    "pages_done": 2,
+    "seconds": 0.3498978789998546,
+    "status": "extracted"
+  },
+  "TEST-031": {
+    "error_code": null,
+    "fields": {
+      "currency": "JPY",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 1,
+    "seconds": 0.01713882699982605,
+    "status": "extracted"
+  },
+  "TEST-032": {
+    "error_code": null,
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer TEST-032",
+      "invoice_date": "2026-02-16",
+      "invoice_number": "INV-TEST-032",
+      "subtotal": "106.00",
+      "supplier_name": "North Supply TEST-032",
+      "tax": "7.00",
+      "total": "113.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "106.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "53.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.01934255099990878,
+    "status": "extracted"
+  },
+  "TEST-033": {
+    "error_code": null,
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-033",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-033",
+      "subtotal": "76.00",
+      "supplier_name": "North Supply TEST-033",
+      "tax": "7.00",
+      "total": "83.00"
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "76.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "38.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.23449653599982412,
+    "status": "extracted"
+  },
+  "TEST-034": {
+    "error_code": null,
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-034",
+      "invoice_date": "2026-02-18",
+      "invoice_number": "INV-TEST-034",
+      "subtotal": "104.00",
+      "supplier_name": "North Supply TEST-034",
+      "tax": "7.00",
+      "total": "111.00"
+    },
+    "issues": [],
+    "line_items": [
+      {
+        "amount": "104.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "52.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.016751160000012533,
+    "status": "extracted"
+  },
+  "TEST-035": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "subtotal": null,
+      "supplier_name": null,
+      "tax": "7.00",
+      "total": null
+    },
+    "issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_number"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "supplier_name"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "total"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ],
+      [
+        "MISSING_OPTIONAL",
+        "line_items"
+      ]
+    ],
+    "line_items": [],
+    "pages_done": 2,
+    "seconds": 0.0197968380000475,
+    "status": "extracted"
+  },
+  "TEST-036": {
+    "error_code": null,
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-036",
+      "invoice_date": "2026-02-20",
+      "invoice_number": "INV-TEST-036",
+      "subtotal": "252.00",
+      "supplier_name": "North Supply TEST-036",
+      "tax": "7.00",
+      "total": "259.00"
+    },
+    "issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "line_items": [
+      {
+        "amount": "261.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "126.00"
+      }
+    ],
+    "pages_done": 1,
+    "seconds": 0.2724943619998612,
+    "status": "extracted"
+  }
+}

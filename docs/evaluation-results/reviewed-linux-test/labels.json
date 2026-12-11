@@ -1,0 +1,1202 @@
+[
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-001",
+      "invoice_date": "2026-01-16",
+      "invoice_number": "INV-TEST-001",
+      "subtotal": "70",
+      "supplier_name": "North Supply TEST-001",
+      "tax": null,
+      "total": "77"
+    },
+    "id": "TEST-001",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "70",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "35"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_tax",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": "2026-01-17",
+      "invoice_number": "INV-TEST-002",
+      "subtotal": "240.00",
+      "supplier_name": "North Supply TEST-002",
+      "tax": "7.00",
+      "total": "247.00"
+    },
+    "id": "TEST-002",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "240.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "120.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_customer",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-003",
+      "invoice_date": "2026-01-18",
+      "invoice_number": "INV-TEST-003",
+      "subtotal": "255.00",
+      "supplier_name": "North Supply TEST-003",
+      "tax": "7.00",
+      "total": "262.00"
+    },
+    "id": "TEST-003",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "246.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "123.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "subtotal_error",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-004",
+      "invoice_date": "2026-01-19",
+      "invoice_number": "INV-TEST-004",
+      "subtotal": "230",
+      "supplier_name": "North Supply TEST-004",
+      "tax": "7",
+      "total": "237"
+    },
+    "id": "TEST-004",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "230",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "115"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "clean",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-005",
+      "invoice_date": "2026-01-20",
+      "invoice_number": "INV-TEST-005",
+      "subtotal": "110.00",
+      "supplier_name": "North Supply TEST-005",
+      "tax": "7.00",
+      "total": "117.00"
+    },
+    "id": "TEST-005",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "119.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "55.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "line_error",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-006",
+      "invoice_date": "2026-01-21",
+      "invoice_number": "INV-TEST-006",
+      "subtotal": "232.00",
+      "supplier_name": "North Supply TEST-006",
+      "tax": null,
+      "total": "239.00"
+    },
+    "id": "TEST-006",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "232.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "116.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_tax",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-007",
+      "invoice_date": "2026-01-22",
+      "invoice_number": "INV-TEST-007",
+      "subtotal": "174.00",
+      "supplier_name": "North Supply TEST-007",
+      "tax": "7.00",
+      "total": "194.00"
+    },
+    "id": "TEST-007",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "174.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "87.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "total_error",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-008",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-008",
+      "subtotal": "86.00",
+      "supplier_name": "North Supply TEST-008",
+      "tax": "7.00",
+      "total": "93.00"
+    },
+    "id": "TEST-008",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "86.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "43.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_date",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-009",
+      "invoice_date": "2026-01-24",
+      "invoice_number": "INV-TEST-009",
+      "subtotal": "224",
+      "supplier_name": "North Supply TEST-009",
+      "tax": "7",
+      "total": "231"
+    },
+    "id": "TEST-009",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "224",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "112"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "clean",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-010",
+      "invoice_date": "2026-01-25",
+      "invoice_number": "INV-TEST-010",
+      "subtotal": "270.00",
+      "supplier_name": "North Supply TEST-010",
+      "tax": "7.00",
+      "total": "277.00"
+    },
+    "id": "TEST-010",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "270.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "135.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "clean",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-011",
+      "invoice_date": "2026-01-26",
+      "invoice_number": "INV-TEST-011",
+      "subtotal": "78.00",
+      "supplier_name": "North Supply TEST-011",
+      "tax": null,
+      "total": "85.00"
+    },
+    "id": "TEST-011",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "78.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "39.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_tax",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-012",
+      "invoice_date": "2026-01-27",
+      "invoice_number": "INV-TEST-012",
+      "subtotal": "114",
+      "supplier_name": "North Supply TEST-012",
+      "tax": "7",
+      "total": "134"
+    },
+    "id": "TEST-012",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "114",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "57"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "total_error",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-013",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-013",
+      "subtotal": "160.00",
+      "supplier_name": "North Supply TEST-013",
+      "tax": "7.00",
+      "total": "167.00"
+    },
+    "id": "TEST-013",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "160.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "80.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "ambiguous_date",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-014",
+      "invoice_date": "2026-01-29",
+      "invoice_number": "INV-TEST-014",
+      "subtotal": "172.00",
+      "supplier_name": "North Supply TEST-014",
+      "tax": "7.00",
+      "total": "192.00"
+    },
+    "id": "TEST-014",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "172.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "86.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "total_error",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "tax"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-015",
+      "invoice_date": "2026-01-30",
+      "invoice_number": "INV-TEST-015",
+      "subtotal": "130",
+      "supplier_name": "North Supply TEST-015",
+      "tax": null,
+      "total": "137"
+    },
+    "id": "TEST-015",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "130",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "65"
+      }
+    ],
+    "pages": 2,
+    "scanned": true,
+    "scenario": "missing_tax",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-016",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-016",
+      "subtotal": "216",
+      "supplier_name": "North Supply TEST-016",
+      "tax": "7",
+      "total": "223"
+    },
+    "id": "TEST-016",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "216",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "108"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "ambiguous_date",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-017",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-017",
+      "subtotal": "196.00",
+      "supplier_name": "North Supply TEST-017",
+      "tax": "7.00",
+      "total": "203.00"
+    },
+    "id": "TEST-017",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "196.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "98.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_date",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer TEST-018",
+      "invoice_date": "2026-02-02",
+      "invoice_number": "INV-TEST-018",
+      "subtotal": "260.00",
+      "supplier_name": "North Supply TEST-018",
+      "tax": "7.00",
+      "total": "267.00"
+    },
+    "id": "TEST-018",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "260.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "130.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_currency",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-019",
+      "invoice_date": "2026-02-03",
+      "invoice_number": "INV-TEST-019",
+      "subtotal": "97.00",
+      "supplier_name": "North Supply TEST-019",
+      "tax": "7.00",
+      "total": "104.00"
+    },
+    "id": "TEST-019",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "88.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "44.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "subtotal_error",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "TOTAL_MISMATCH",
+        "total"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-020",
+      "invoice_date": "2026-02-04",
+      "invoice_number": "INV-TEST-020",
+      "subtotal": "134.00",
+      "supplier_name": "North Supply TEST-020",
+      "tax": "7.00",
+      "total": "154.00"
+    },
+    "id": "TEST-020",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "134.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "67.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "total_error",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": null,
+      "invoice_date": "2026-02-05",
+      "invoice_number": "INV-TEST-021",
+      "subtotal": "248.00",
+      "supplier_name": "North Supply TEST-021",
+      "tax": "7.00",
+      "total": "255.00"
+    },
+    "id": "TEST-021",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "248.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "124.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_customer",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-022",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-022",
+      "subtotal": "234.00",
+      "supplier_name": "North Supply TEST-022",
+      "tax": "7.00",
+      "total": "241.00"
+    },
+    "id": "TEST-022",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "234.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "117.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "ambiguous_date",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer TEST-023",
+      "invoice_date": "2026-02-07",
+      "invoice_number": "INV-TEST-023",
+      "subtotal": "152.00",
+      "supplier_name": "North Supply TEST-023",
+      "tax": "7.00",
+      "total": "159.00"
+    },
+    "id": "TEST-023",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "152.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "76.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_currency",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-024",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-024",
+      "subtotal": "130.00",
+      "supplier_name": "North Supply TEST-024",
+      "tax": "7.00",
+      "total": "137.00"
+    },
+    "id": "TEST-024",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "130.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "65.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_date",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": null,
+      "invoice_date": "2026-02-09",
+      "invoice_number": "INV-TEST-025",
+      "subtotal": "76.00",
+      "supplier_name": "North Supply TEST-025",
+      "tax": "7.00",
+      "total": "83.00"
+    },
+    "id": "TEST-025",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "76.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "38.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "missing_customer",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "BAD_DATE",
+        "invoice_date"
+      ],
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-026",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-026",
+      "subtotal": "178",
+      "supplier_name": "North Supply TEST-026",
+      "tax": "7",
+      "total": "185"
+    },
+    "id": "TEST-026",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "178",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "89"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "ambiguous_date",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer TEST-027",
+      "invoice_date": "2026-02-11",
+      "invoice_number": "INV-TEST-027",
+      "subtotal": "242",
+      "supplier_name": "North Supply TEST-027",
+      "tax": "7",
+      "total": "249"
+    },
+    "id": "TEST-027",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "242",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "121"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_currency",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-028",
+      "invoice_date": "2026-02-12",
+      "invoice_number": "INV-TEST-028",
+      "subtotal": "229.00",
+      "supplier_name": "North Supply TEST-028",
+      "tax": "7.00",
+      "total": "236.00"
+    },
+    "id": "TEST-028",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "220.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "110.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "subtotal_error",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-029",
+      "invoice_date": "2026-02-13",
+      "invoice_number": "INV-TEST-029",
+      "subtotal": "212.00",
+      "supplier_name": "North Supply TEST-029",
+      "tax": "7.00",
+      "total": "219.00"
+    },
+    "id": "TEST-029",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "221.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "106.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "line_error",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_OPTIONAL",
+        "customer_name"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": null,
+      "invoice_date": "2026-02-14",
+      "invoice_number": "INV-TEST-030",
+      "subtotal": "224.00",
+      "supplier_name": "North Supply TEST-030",
+      "tax": "7.00",
+      "total": "231.00"
+    },
+    "id": "TEST-030",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "224.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "112.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": true,
+    "scenario": "missing_customer",
+    "split": "test"
+  },
+  {
+    "currency": "JPY",
+    "expected_issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "JPY",
+      "customer_name": "Blue Buyer TEST-031",
+      "invoice_date": "2026-02-15",
+      "invoice_number": "INV-TEST-031",
+      "subtotal": "142",
+      "supplier_name": "North Supply TEST-031",
+      "tax": "7",
+      "total": "149"
+    },
+    "id": "TEST-031",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "151",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "71"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "line_error",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "currency"
+      ]
+    ],
+    "fields": {
+      "currency": null,
+      "customer_name": "Blue Buyer TEST-032",
+      "invoice_date": "2026-02-16",
+      "invoice_number": "INV-TEST-032",
+      "subtotal": "106.00",
+      "supplier_name": "North Supply TEST-032",
+      "tax": "7.00",
+      "total": "113.00"
+    },
+    "id": "TEST-032",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "106.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "53.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "missing_currency",
+    "split": "test"
+  },
+  {
+    "currency": "USD",
+    "expected_issues": [
+      [
+        "MISSING_REQUIRED",
+        "invoice_date"
+      ]
+    ],
+    "fields": {
+      "currency": "USD",
+      "customer_name": "Blue Buyer TEST-033",
+      "invoice_date": null,
+      "invoice_number": "INV-TEST-033",
+      "subtotal": "76.00",
+      "supplier_name": "North Supply TEST-033",
+      "tax": "7.00",
+      "total": "83.00"
+    },
+    "id": "TEST-033",
+    "layout": "standard",
+    "line_items": [
+      {
+        "amount": "76.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "38.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "missing_date",
+    "split": "test"
+  },
+  {
+    "currency": "EUR",
+    "expected_issues": [],
+    "fields": {
+      "currency": "EUR",
+      "customer_name": "Blue Buyer TEST-034",
+      "invoice_date": "2026-02-18",
+      "invoice_number": "INV-TEST-034",
+      "subtotal": "104.00",
+      "supplier_name": "North Supply TEST-034",
+      "tax": "7.00",
+      "total": "111.00"
+    },
+    "id": "TEST-034",
+    "layout": "reordered",
+    "line_items": [
+      {
+        "amount": "104.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "52.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": false,
+    "scenario": "clean",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-035",
+      "invoice_date": "2026-02-19",
+      "invoice_number": "INV-TEST-035",
+      "subtotal": "149.00",
+      "supplier_name": "North Supply TEST-035",
+      "tax": "7.00",
+      "total": "156.00"
+    },
+    "id": "TEST-035",
+    "layout": "statement",
+    "line_items": [
+      {
+        "amount": "140.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "70.00"
+      }
+    ],
+    "pages": 2,
+    "scanned": false,
+    "scenario": "subtotal_error",
+    "split": "test"
+  },
+  {
+    "currency": "BDT",
+    "expected_issues": [
+      [
+        "LINE_MATH",
+        "line_items.1.amount"
+      ],
+      [
+        "SUBTOTAL_MISMATCH",
+        "subtotal"
+      ]
+    ],
+    "fields": {
+      "currency": "BDT",
+      "customer_name": "Blue Buyer TEST-036",
+      "invoice_date": "2026-02-20",
+      "invoice_number": "INV-TEST-036",
+      "subtotal": "252.00",
+      "supplier_name": "North Supply TEST-036",
+      "tax": "7.00",
+      "total": "259.00"
+    },
+    "id": "TEST-036",
+    "layout": "receipt",
+    "line_items": [
+      {
+        "amount": "261.00",
+        "description": "Copy paper",
+        "quantity": "2",
+        "unit_price": "126.00"
+      }
+    ],
+    "pages": 1,
+    "scanned": true,
+    "scenario": "line_error",
+    "split": "test"
+  }
+]
