@@ -14,7 +14,7 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 .\.venv\Scripts\python.exe -m alembic -c backend/alembic.ini upgrade head
 ```
 
-Generate a private token with `.\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"`. Open the project-root `.env` in Notepad and replace the blank `ADMIN_API_KEY=` value with that token. Keep `EXTRACTION_PROVIDER=rules` for a fully local demo. Save the settings in the file and restart any running API.
+Generate a private token with `.\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"`. Open the project-root `.env` in Notepad and replace the blank `ADMIN_API_KEY=` value with that token. Keep `EXTRACTION_PROVIDER=rules` for a fully local demo. Save the settings and restart any running API. Each reviewer generates their own token. If you previously set `ADMIN_API_KEY` as a PowerShell environment variable in the API terminal, clear it with `Remove-Item Env:ADMIN_API_KEY -ErrorAction SilentlyContinue` before starting the API so the `.env` value is used.
 
 For image or scan OCR, install Tesseract and English language data. Point `TESSERACT_CMD` at the executable and, when needed, `TESSERACT_DATA_DIR` at its language directory. The [ingestion guide](docs/ingestion.md) includes Windows and Bengali pack instructions. Text PDFs and spreadsheets work without OCR.
 
@@ -40,7 +40,7 @@ $env:NEXT_PUBLIC_API_BASE_URL = 'http://127.0.0.1:8001/api/v1'
 npm.cmd --prefix frontend run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) and enter the admin token value. The worker stays open while waiting for jobs. From a fourth terminal you can also run `Invoke-RestMethod http://127.0.0.1:8001/api/v1/health` or execute the automated smoke check below. It stores synthetic PDF and ledger records in the configured database and applies a synthetic correction. Use a development database.
+Open [http://localhost:3000](http://localhost:3000) and paste the exact value after `ADMIN_API_KEY=` into **Admin token**, then select **Sign in**. For API calls, send the same value in the `Authorization: Bearer <token>` header. If sign-in returns `401 Unauthorized`, check that the API has been restarted and that the token matches the value loaded by the API. The worker stays open while waiting for jobs. From a fourth terminal you can also run `Invoke-RestMethod http://127.0.0.1:8001/api/v1/health` or execute the automated smoke check below. It stores synthetic PDF and ledger records in the configured database and applies a synthetic correction. Use a development database.
 
 ```powershell
 .\.venv\Scripts\python.exe scripts\smoke_delivery.py
